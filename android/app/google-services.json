@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1006062220038",
+    "project_id": "quickseat-demo-a7c8d",
+    "storage_bucket": "quickseat-demo-a7c8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006062220038:android:6eb9c914823bf90912a487",
+        "android_client_info": {
+          "package_name": "com.vats.quickseat.quickseat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDW3GxXbINne76ZdAsAcEAtGeFaUc4E7b0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
